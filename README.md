@@ -1,3 +1,5 @@
+
+
 # 高级多船智能体训练环境
 
 本项目实现了一个基于PPO算法的高级多船智能体训练与仿真平台，支持多智能体协作、复杂奖励系统、自适应学习、经验回放、环境事件等功能，适用于强化学习、群体智能、协同控制等研究方向。
@@ -11,6 +13,7 @@ envs/
     advanced_multi_ship_env.py    # 高级多船环境主类
     multi_ship_env.py             # 基础多船环境
     components/
+        __init__.py
         base_entity.py            # 基础实体类
         environment_events.py     # 环境事件系统
         experience_buffer.py      # 经验回放缓冲区
